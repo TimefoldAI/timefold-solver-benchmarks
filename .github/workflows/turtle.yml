@@ -21,7 +21,7 @@ jobs:
     concurrency:
       group: turtle-${{ matrix.example }}
       cancel-in-progress: true
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04-arm # Github-hosted Arm runner; free and GA for this public repo.
     strategy:
       matrix:
         example: [cloudbalancing, conferencescheduling, curriculumcourse, examination, flow_shop, machinereassignment, meetingscheduling, nurserostering, pas, taskassigning, travelingtournament, vehiclerouting]
